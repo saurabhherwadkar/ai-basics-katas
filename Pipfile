@@ -4,28 +4,18 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-
-pandas="*"
-numpy="*"
-xlwt="*" 
-openpyxl="*"  
-xlsxwriter="*"  
-xlrd="*" 
-featuretools = "*"
-matplotlib="*"
-seaborn="*"
+pandas = ">=2.2.0"
+numpy = ">=1.26.0"
+openpyxl = ">=3.1.0"
+matplotlib = ">=3.8.0"
+seaborn = ">=0.13.0"
+scikit-learn = ">=1.4.0"
+pyyaml = ">=6.0.0"
 
 [dev-packages]
-
-pandas="*"
-numpy="*"
-xlwt="*" 
-openpyxl="*"  
-xlsxwriter="*"  
-xlrd="*" 
-featuretools = "*"
-matplotlib="*"
-seaborn="*"
+pytest = ">=8.0.0"
+pytest-cov = ">=4.1.0"
+flake8 = ">=7.0.0"
 
 [requires]
-python_version = "3.9"
+python_version = "3.11"

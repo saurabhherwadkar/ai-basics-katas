@@ -1,0 +1,85 @@
+# =============================================================================
+# Application Settings Configuration
+# =============================================================================
+# This file contains all environment-specific settings for the application.
+# Modify values here to change behavior without touching source code.
+# =============================================================================
+
+# --- Logging Configuration ---
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: "INFO"
+  # Log output format string
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  # Date format for log timestamps
+  date_format: "%Y-%m-%d %H:%M:%S"
+  # Log file path (relative to project root)
+  file: "output/application.log"
+  # Maximum log file size in bytes before rotation (5 MB)
+  max_file_size: 5242880
+  # Number of backup log files to keep
+  backup_count: 3
+
+# --- Data Paths Configuration ---
+data:
+  # Input data directory path
+  input_directory: "data"
+  # Output data directory path
+  output_directory: "output"
+  # Supermarket sales dataset filename
+  supermarket_sales_file: "supermarket_sales.csv"
+
+# --- Pandas Module Settings ---
+pandas:
+  # Output CSV filename for country data export
+  output_csv_filename: "country_data.csv"
+  # Output Excel filename for country data export
+  output_excel_filename: "country_data.xlsx"
+
+# --- NumPy Module Settings ---
+numpy:
+  # Upper bound for random integer generation (exclusive)
+  random_upper_bound: 100
+  # Seed for reproducible random number generation (null for no seed)
+  random_seed: null
+
+# --- Feature Engineering Settings ---
+feature_engineering:
+  # Threshold for binary unit price classification
+  unit_price_threshold: 50
+  # Columns to group by for aggregation
+  groupby_column: "Branch"
+  # Columns to compute mean aggregation on
+  mean_columns:
+    - "Tax 5%"
+    - "Unit price"
+  # Columns to compute standard deviation on
+  std_columns:
+    - "Tax 5%"
+    - "Unit price"
+  # Columns to count occurrences of
+  count_columns:
+    - "Product line"
+    - "Gender"
+
+# --- Visualization Settings ---
+visualization:
+  # Figure width in inches
+  figure_width: 15
+  # Figure height in inches
+  figure_height: 6
+  # Seaborn color palette hex codes
+  color_palette:
+    - "#851836"
+    - "#edbd17"
+  # Seaborn plot style
+  style: "darkgrid"
+  # Whether to display plots interactively
+  show_plots: true
+
+# --- sklearn Settings ---
+sklearn:
+  # Test size ratio for train/test split
+  test_size: 0.2
+  # Random state for reproducibility
+  random_state: 42

@@ -2,6 +2,19 @@
 
 A structured Python project for learning and practicing fundamental AI and data science concepts. This project covers pandas DataFrame operations, NumPy mathematical computations, feature engineering techniques, and scikit-learn preprocessing workflows.
 
+## Key Learning Objectives
+
+- Understand how to construct and manipulate pandas DataFrames for tabular data analysis
+- Apply NumPy array operations and mathematical functions for efficient numerical computation
+- Implement feature engineering techniques including log transforms, scaling, and aggregations
+- Use scikit-learn preprocessing pipelines for real-world data preparation workflows
+- Practice data validation strategies to detect missing values and schema inconsistencies
+- Encode categorical variables using one-hot encoding for machine learning compatibility
+- Extract meaningful features from datetime columns such as year, month, and day of week
+- Configure Python projects with YAML-based settings for reproducible experiment management
+- Write unit tests with pytest to verify data transformations and ensure code correctness
+- Structure a modular Python codebase following separation of concerns for maintainability
+
 ## Project Structure
 
 ```
